@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ahmed Zanoon Hashish | Electrical Power & Machines Engineer</title>
+    <meta
+      name="description"
+      content="Premium bilingual portfolio for Ahmed Zanoon Hashish, Electrical Power & Machines Engineer focused on power distribution, automation, renewable energy, and technical office workflows."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="assets/portrait.webp" />
+    <link rel="stylesheet" href="styles.css?v=13" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Ahmed Zanoon Hashish home">
+        <span class="brand-mark">AZ</span>
+        <span data-i18n="brand.name">Ahmed Zanoon</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open navigation"
+      >
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+
+      <nav id="primary-navigation" class="nav-links" aria-label="Portfolio sections">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#graduation-project" data-i18n="nav.project">Graduation Project</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="language-switcher" role="group" aria-label="Language switcher">
+        <button class="lang-button is-active" type="button" data-lang="en" aria-pressed="true">
+          English
+        </button>
+        <button class="lang-button" type="button" data-lang="ar" aria-pressed="false">
+          العربية
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section-dark" aria-labelledby="hero-title">
+        <canvas id="particle-scene" aria-hidden="true"></canvas>
+        <img
+          class="hero-ambient parallax-image"
+          src="assets/grid-horizon.webp"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="glow-line" aria-hidden="true"></div>
+
+        <div class="hero-inner">
+          <div class="hero-copy reveal">
+            <p class="eyebrow" data-i18n="hero.eyebrow">Power Systems / Automation / MEP</p>
+            <h1 id="hero-title" data-i18n="hero.name">Ahmed Zanoon Hashish</h1>
+            <p class="hero-title" data-i18n="hero.title">
+              Electrical Power & Machines Engineer
+            </p>
+            <p class="hero-lede" data-i18n="hero.lede">
+              I design reliable electrical power systems with a focus on distribution
+              networks, automation, renewable energy integration, and smart engineering
+              solutions.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">
+                <i data-lucide="folder-open" aria-hidden="true"></i>
+                <span data-i18n="hero.projects">View Projects</span>
+              </a>
+              <a class="button button-ghost" href="Ahmed_Zanoon_CV.pdf" download>
+                <i data-lucide="download" aria-hidden="true"></i>
+                <span data-i18n="hero.cv">Download CV</span>
+              </a>
+              <a class="button button-ghost" href="#contact">
+                <i data-lucide="send" aria-hidden="true"></i>
+                <span data-i18n="hero.contact">Contact Me</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-portrait reveal" aria-label="Professional portrait">
+            <div class="image-shell portrait-shell">
+              <img
+                src="assets/portrait.webp"
+                alt="Ahmed Zanoon Hashish in a dark electrical engineering portfolio scene"
+                width="1086"
+                height="1448"
+                fetchpriority="high"
+              />
+            </div>
+            <div class="hero-stats" aria-label="Portfolio highlights">
+              <article>
+                <strong data-i18n="stats.grade">Excellent</strong>
+                <span data-i18n="stats.project">Graduation Project</span>
+              </article>
+              <article>
+                <strong data-i18n="stats.gpa">Very Good</strong>
+                <span data-i18n="stats.education">Academic Grade</span>
+              </article>
+              <article>
+                <strong data-i18n="stats.grad">June 2026</strong>
+                <span data-i18n="stats.graduation">Graduation</span>
+              </article>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="section split-section" aria-labelledby="about-title">
+        <div class="section-copy reveal">
+          <p class="eyebrow" data-i18n="about.eyebrow">About</p>
+          <h2 id="about-title" data-i18n="about.title">
+            Practical power engineering shaped for design, control, and delivery.
+          </h2>
+          <p data-i18n="about.body">
+            I am an Electrical Power & Machines Engineer with a strong interest in
+            power distribution, control systems, industrial automation, and sustainable
+            energy solutions. I focus on applying engineering calculations, design
+            tools, and practical problem-solving to deliver reliable and efficient
+            electrical systems.
+          </p>
+        </div>
+        <div class="image-shell ambient-card reveal">
+          <img
+            class="parallax-image"
+            src="assets/power-grid.webp"
+            alt="Dark smart grid visualization for electrical power systems"
+            width="1086"
+            height="1448"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <section id="education" class="section" aria-labelledby="education-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="education.eyebrow">Education</p>
+          <h2 id="education-title" data-i18n="education.title">
+            Electrical Power and Machines academic foundation.
+          </h2>
+        </div>
+        <div class="content-grid two-col">
+          <article class="glass-card reveal">
+            <div class="icon-chip"><i data-lucide="graduation-cap" aria-hidden="true"></i></div>
+            <h3 data-i18n="education.university">University of Benha, Shoubra Faculty of Engineering</h3>
+            <p data-i18n="education.department">
+              Electrical Power and Machines Engineering Department
+            </p>
+          </article>
+          <article class="glass-card reveal">
+            <div class="detail-list">
+              <div>
+                <span data-i18n="education.gradLabel">Graduation</span>
+                <strong data-i18n="education.gradValue">June 2026</strong>
+              </div>
+              <div>
+                <span data-i18n="education.gradeLabel">GPA</span>
+                <strong data-i18n="education.gradeValue">Very Good</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="graduation-project"
+        class="section project-section"
+        aria-labelledby="graduation-project-title"
+      >
+        <div class="project-feature reveal">
+          <div class="image-shell project-visual">
+            <img
+              class="parallax-image"
+              src="assets/hospital-smart-grid.webp"
+              alt="Dark smart hospital electrical systems and renewable energy visualization"
+              width="1086"
+              height="1448"
+              loading="lazy"
+            />
+          </div>
+          <div class="project-details">
+            <p class="eyebrow" data-i18n="project.eyebrow">Graduation Project</p>
+            <h2 id="graduation-project-title" data-i18n="project.title">
+              Design of Electrical Systems for a Hospital Using Smart Solutions & Renewable Energy
+            </h2>
+            <p data-i18n="project.body">
+              A complete electrical design project for a hospital facility integrating
+              smart solutions and renewable energy. My role included team coordination,
+              transformer, generator and UPS selection, panel schedule calculations,
+              load balancing, cable sizing, voltage drop calculations, short-circuit
+              calculations, MCC panel selection, and MEP starting methods.
+            </p>
+            <div class="project-grade">
+              <span data-i18n="project.degreeLabel">Project Degree</span>
+              <strong data-i18n="project.degree">Excellent</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="skills.eyebrow">Core Skills</p>
+          <h2 id="skills-title" data-i18n="skills.title">
+            Power design, automation, and technical office capabilities.
+          </h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card reveal"><i data-lucide="zap" aria-hidden="true"></i><span data-i18n="skills.powerDistribution">Power Distribution Systems</span></article>
+          <article class="skill-card reveal"><i data-lucide="route" aria-hidden="true"></i><span data-i18n="skills.lvMv">LV/MV Electrical Design</span></article>
+          <article class="skill-card reveal"><i data-lucide="cable" aria-hidden="true"></i><span data-i18n="skills.cable">Cable Sizing</span></article>
+          <article class="skill-card reveal"><i data-lucide="activity" aria-hidden="true"></i><span data-i18n="skills.voltage">Voltage Drop Calculations</span></article>
+          <article class="skill-card reveal"><i data-lucide="triangle-alert" aria-hidden="true"></i><span data-i18n="skills.shortCircuit">Short-Circuit Calculations</span></article>
+          <article class="skill-card reveal"><i data-lucide="panel-top" aria-hidden="true"></i><span data-i18n="skills.panel">Panel Schedules</span></article>
+          <article class="skill-card reveal"><i data-lucide="battery-charging" aria-hidden="true"></i><span data-i18n="skills.selection">Transformer, Generator & UPS Selection</span></article>
+          <article class="skill-card reveal"><i data-lucide="blocks" aria-hidden="true"></i><span data-i18n="skills.mcc">MCC Panels</span></article>
+          <article class="skill-card reveal"><i data-lucide="cpu" aria-hidden="true"></i><span data-i18n="skills.control">Control Systems</span></article>
+          <article class="skill-card reveal"><i data-lucide="code-2" aria-hidden="true"></i><span data-i18n="skills.plc">PLC Programming</span></article>
+          <article class="skill-card reveal"><i data-lucide="git-branch" aria-hidden="true"></i><span data-i18n="skills.classic">Classic Control</span></article>
+          <article class="skill-card reveal"><i data-lucide="power" aria-hidden="true"></i><span data-i18n="skills.starters">Motor Starters</span></article>
+          <article class="skill-card reveal"><i data-lucide="gauge" aria-hidden="true"></i><span data-i18n="skills.vfd">VFD Drives</span></article>
+          <article class="skill-card reveal"><i data-lucide="radar" aria-hidden="true"></i><span data-i18n="skills.sensors">Sensors & Troubleshooting</span></article>
+          <article class="skill-card reveal"><i data-lucide="briefcase-business" aria-hidden="true"></i><span data-i18n="skills.office">Technical Office Engineering</span></article>
+          <article class="skill-card reveal"><i data-lucide="file-spreadsheet" aria-hidden="true"></i><span data-i18n="skills.boq">BOQs & Quantity Surveying</span></article>
+          <article class="skill-card reveal"><i data-lucide="drafting-compass" aria-hidden="true"></i><span data-i18n="skills.drawings">Shop Drawings</span></article>
+          <article class="skill-card reveal"><i data-lucide="radio-tower" aria-hidden="true"></i><span data-i18n="skills.lowCurrent">Low Current Systems</span></article>
+        </div>
+      </section>
+
+      <section id="tools" class="section split-section tools-section" aria-labelledby="tools-title">
+        <div class="section-copy reveal">
+          <p class="eyebrow" data-i18n="tools.eyebrow">Software Tools</p>
+          <h2 id="tools-title" data-i18n="tools.title">
+            Engineering software aligned with consultant and contractor workflows.
+          </h2>
+          <div class="tool-cloud" aria-label="Software tools">
+            <span>AutoCAD</span>
+            <span>ETAP</span>
+            <span>Dialux Evo</span>
+            <span>MATLAB</span>
+            <span>Factory I/O</span>
+            <span>EKTS</span>
+            <span>LogixPro</span>
+            <span>Proteus</span>
+            <span>Microsoft Office</span>
+          </div>
+        </div>
+        <div class="image-shell ambient-card reveal">
+          <img
+            class="parallax-image"
+            src="assets/monitoring-dashboard.webp"
+            alt="Dark holographic engineering monitoring dashboard"
+            width="1086"
+            height="1448"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="experience.eyebrow">Training & Experience</p>
+          <h2 id="experience-title" data-i18n="experience.title">
+            Hands-on exposure across automation, power design, and technical office work.
+          </h2>
+        </div>
+        <div class="experience-grid">
+          <article class="experience-card reveal">
+            <div class="image-shell experience-image">
+              <img
+                src="assets/control-panel.webp"
+                alt="Dark industrial automation control cabinet"
+                width="1086"
+                height="1448"
+                loading="lazy"
+              />
+            </div>
+            <div>
+              <p class="card-kicker" data-i18n="experience.ha.period">Jul 2024 to Sep 2024</p>
+              <h3 data-i18n="experience.ha.company">HA Consulting Group</h3>
+              <p class="role" data-i18n="experience.ha.role">Trainee</p>
+              <p data-i18n="experience.ha.focus">
+                Control systems, PLC programming, Siemens S7-1200, Schneider, Delta,
+                Wecon PLCs, classic control circuits, ATS, motor starters, PFC,
+                industrial sensors, AC motor drives, TIA Portal, Factory I/O, EKTS,
+                LogixPro, troubleshooting, and automation systems.
+              </p>
+            </div>
+          </article>
+
+          <article class="experience-card reveal">
+            <div class="image-shell experience-image">
+              <img
+                src="assets/substation-room.webp"
+                alt="Dark electrical room with transformers and electrical panels"
+                width="1086"
+                height="1448"
+                loading="lazy"
+              />
+            </div>
+            <div>
+              <p class="card-kicker" data-i18n="experience.eduneers.period">Jun 2025 to Sep 2025</p>
+              <h3 data-i18n="experience.eduneers.company">
+                Eduneers for Training and Engineering Solutions
+              </h3>
+              <p class="role" data-i18n="experience.eduneers.role">Electrical Power Systems Design Trainee</p>
+              <p data-i18n="experience.eduneers.focus">
+                Electrical power systems design from concept to detailed design,
+                calculations, drawings, specifications, AutoCAD, Dialux, ETAP, Ecodial,
+                technical office engineering, shop drawings, BOQs, material submittals,
+                quantity surveying, LV/MV systems, site engineering, and low-current systems.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="projects.eyebrow">Projects</p>
+          <h2 id="projects-title" data-i18n="projects.title">
+            Applied projects connecting design calculations, control, and simulation.
+          </h2>
+        </div>
+        <div class="content-grid four-col">
+          <article class="glass-card project-card reveal">
+            <i data-lucide="hospital" aria-hidden="true"></i>
+            <h3 data-i18n="projects.hospital.title">Hospital Electrical Systems</h3>
+            <p data-i18n="projects.hospital.body">
+              Graduation project using smart solutions and renewable energy.
+            </p>
+          </article>
+          <article class="glass-card project-card reveal">
+            <i data-lucide="battery" aria-hidden="true"></i>
+            <h3 data-i18n="projects.power.title">Power Supply Negative Output</h3>
+            <p data-i18n="projects.power.body">
+              Power conversion and voltage regulation project.
+            </p>
+          </article>
+          <article class="glass-card project-card reveal">
+            <i data-lucide="rotate-3d" aria-hidden="true"></i>
+            <h3 data-i18n="projects.motor.title">DC Motor Simulation</h3>
+            <p data-i18n="projects.motor.body">
+              MATLAB simulation analyzing armature voltage, field voltage, speed, and load behavior.
+            </p>
+          </article>
+          <article class="glass-card project-card reveal">
+            <i data-lucide="sliders-horizontal" aria-hidden="true"></i>
+            <h3 data-i18n="projects.ball.title">Ball on Beam Prototype</h3>
+            <p data-i18n="projects.ball.body">
+              PID control prototype with stability analysis, controller tuning, and real-time feedback.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="volunteering" class="section split-section compact-section" aria-labelledby="volunteering-title">
+        <div class="section-copy reveal">
+          <p class="eyebrow" data-i18n="volunteering.eyebrow">Volunteering</p>
+          <h2 id="volunteering-title" data-i18n="volunteering.title">
+            EIT Team - Shoubra Faculty of Engineering
+          </h2>
+          <p class="role" data-i18n="volunteering.role">Active Member, 2022-2024</p>
+          <p data-i18n="volunteering.body">
+            Developed practical knowledge in automatic control and supported team
+            coordination, event organization, and internal operations.
+          </p>
+        </div>
+        <div class="mini-panel reveal">
+          <i data-lucide="users" aria-hidden="true"></i>
+          <strong data-i18n="volunteering.badge">Teamwork, communication, and engineering culture</strong>
+        </div>
+      </section>
+
+      <section id="languages" class="section compact-section" aria-labelledby="languages-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-i18n="languages.eyebrow">Languages</p>
+          <h2 id="languages-title" data-i18n="languages.title">Professional communication profile.</h2>
+        </div>
+        <div class="content-grid two-col">
+          <article class="language-card reveal">
+            <span data-i18n="languages.arabic">Arabic</span>
+            <strong data-i18n="languages.native">Native</strong>
+          </article>
+          <article class="language-card reveal">
+            <span data-i18n="languages.english">English</span>
+            <strong data-i18n="languages.b1">B1</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section" aria-labelledby="contact-title">
+        <img
+          class="contact-bg parallax-image"
+          src="assets/grid-horizon.webp"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+        />
+        <div class="contact-copy reveal">
+          <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+          <h2 id="contact-title" data-i18n="contact.title">
+            Open to junior electrical design, automation, site, and technical office roles.
+          </h2>
+        </div>
+        <div class="contact-grid">
+          <a class="contact-card reveal" href="mailto:engahmedzanoon89@gmail.com">
+            <i data-lucide="mail" aria-hidden="true"></i>
+            <span data-i18n="contact.emailLabel">Email</span>
+            <strong>engahmedzanoon89@gmail.com</strong>
+          </a>
+          <a class="contact-card reveal" href="https://wa.me/201211791701">
+            <i data-lucide="message-circle" aria-hidden="true"></i>
+            <span data-i18n="contact.whatsappLabel">WhatsApp</span>
+            <strong>01211791701</strong>
+          </a>
+          <a class="contact-card reveal" href="https://www.linkedin.com/in/ahmed-zanoon-a6340025b/">
+            <i data-lucide="external-link" aria-hidden="true"></i>
+            <span data-i18n="contact.linkedinLabel">LinkedIn</span>
+            <strong>ahmed-zanoon-a6340025b</strong>
+          </a>
+          <article class="contact-card reveal">
+            <i data-lucide="map-pin" aria-hidden="true"></i>
+            <span data-i18n="contact.locationLabel">Location</span>
+            <strong data-i18n="contact.location">Tukh, Al-Qalyubia, Egypt</strong>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span data-i18n="footer.name">Ahmed Zanoon Hashish</span>
+      <span data-i18n="footer.title">Electrical Power & Machines Engineer</span>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js?v=13"></script>
+  </body>
+</html>
