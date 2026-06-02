@@ -4,7 +4,37 @@ const navToggle = document.querySelector(".nav-toggle");
 const navLinks = document.querySelector(".nav-links");
 const langButtons = document.querySelectorAll(".lang-button");
 const canvas = document.querySelector("#particle-scene");
+const chatWidget = document.querySelector("[data-chat-widget]");
+const chatLauncher = document.querySelector("[data-chat-launcher]");
+const chatPanel = document.querySelector("#portfolio-chat-panel");
+const chatClose = document.querySelector("[data-chat-close]");
+const chatThread = document.querySelector("[data-chat-thread]");
+const chatPromptButtons = document.querySelectorAll("[data-chat-topic]");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+let currentLanguage = "en";
+
+const chatReplies = {
+  en: {
+    skills:
+      "Ahmed focuses on LV/MV distribution, cable sizing, voltage drop, short-circuit calculations, panel schedules, PLC basics, classic control, VFDs, and technical office deliverables.",
+    project:
+      "His graduation project is a hospital electrical design package using smart solutions and renewable energy, covering transformers, generators, UPS, load balancing, cables, voltage drop, short-circuit studies, and MCC panels.",
+    experience:
+      "Ahmed trained with HA Consulting Group on automation and PLC systems, and with Eduneers on power systems design, shop drawings, BOQs, material submittals, LV/MV systems, and low-current systems.",
+    contact:
+      "You can contact Ahmed by email at engahmedzanoon89@gmail.com or WhatsApp at 01211791701. The buttons below open both directly.",
+  },
+  ar: {
+    skills:
+      "يركز أحمد على تصميم الجهد المنخفض والمتوسط، اختيار الكابلات، حسابات هبوط الجهد والقصر، جداول اللوحات، أساسيات PLC، التحكم الكلاسيكي، مغيرات السرعة، وأعمال المكتب الفني.",
+    project:
+      "مشروع تخرجه هو تصميم كهربائي لمستشفى باستخدام الحلول الذكية والطاقة المتجددة، ويشمل المحولات والمولدات وUPS وتوازن الأحمال والكابلات وهبوط الجهد وحسابات القصر ولوحات MCC.",
+    experience:
+      "تدرب أحمد في HA Consulting Group على الأتمتة وأنظمة PLC، وتدرب في Eduneers على تصميم أنظمة القوى والرسومات التنفيذية وجداول الكميات واعتماد المواد وأنظمة الجهد المنخفض والمتوسط والتيار الخفيف.",
+    contact:
+      "يمكنك التواصل مع أحمد عبر البريد engahmedzanoon89@gmail.com أو واتساب 01211791701. الأزرار بالأسفل تفتح طرق التواصل مباشرة.",
+  },
+};
 
 const translations = {
   ar: {
@@ -118,6 +148,17 @@ const translations = {
       "contact.linkedinLabel": "لينكدإن",
       "contact.locationLabel": "الموقع",
       "contact.location": "طوخ، القليوبية، مصر",
+      "chat.kicker": "مساعد المحفظة",
+      "chat.title": "اسأل عن أحمد",
+      "chat.welcome":
+        "مرحبًا، يمكنني مساعدتك في معرفة مهارات أحمد، مشروع التخرج، الخبرات التدريبية، أو أفضل طريقة للتواصل معه.",
+      "chat.prompt.skills": "المهارات الأساسية",
+      "chat.prompt.project": "مشروع التخرج",
+      "chat.prompt.experience": "الخبرات التدريبية",
+      "chat.prompt.contact": "تواصل مع أحمد",
+      "chat.email": "البريد",
+      "chat.whatsapp": "واتساب",
+      "chat.launcher": "اسأل أحمد",
       "footer.name": "أحمد زنون حشيش",
       "footer.title": "مهندس قوى وآلات كهربائية",
     },
@@ -144,6 +185,7 @@ function closeNavigation() {
 function applyLanguage(language) {
   const isArabic = language === "ar";
   const dictionary = translations[language]?.text || {};
+  currentLanguage = isArabic ? "ar" : "en";
 
   document.documentElement.lang = isArabic ? "ar" : "en";
   document.documentElement.dir = isArabic ? "rtl" : "ltr";
@@ -169,7 +211,48 @@ function applyLanguage(language) {
     button.setAttribute("aria-pressed", String(active));
   });
 
+  updateChatLabels();
+  document.querySelectorAll(".chat-message.is-generated").forEach((message) => message.remove());
   closeNavigation();
+}
+
+function updateChatLabels() {
+  if (!chatLauncher || !chatClose) return;
+
+  chatLauncher.setAttribute(
+    "aria-label",
+    currentLanguage === "ar" ? "افتح مساعد أحمد" : "Open Ahmed assistant",
+  );
+  chatClose.setAttribute(
+    "aria-label",
+    currentLanguage === "ar" ? "إغلاق المحادثة" : "Close chat",
+  );
+}
+
+function setChatOpen(isOpen) {
+  if (!chatPanel || !chatLauncher) return;
+
+  chatPanel.hidden = !isOpen;
+  chatWidget?.classList.toggle("is-open", isOpen);
+  chatLauncher.setAttribute("aria-expanded", String(isOpen));
+}
+
+function addChatMessage(text) {
+  if (!chatThread) return;
+
+  const message = document.createElement("article");
+  message.className = "chat-message bot is-generated";
+  const avatar = document.createElement("span");
+  const paragraph = document.createElement("p");
+
+  avatar.className = "chat-avatar";
+  avatar.setAttribute("aria-hidden", "true");
+  avatar.textContent = "AZ";
+  paragraph.textContent = text;
+
+  message.append(avatar, paragraph);
+  chatThread.append(message);
+  chatThread.scrollTop = chatThread.scrollHeight;
 }
 
 function updateParallax() {
@@ -211,6 +294,33 @@ navLinks?.addEventListener("click", (event) => {
 
 langButtons.forEach((button) => {
   button.addEventListener("click", () => applyLanguage(button.dataset.lang || "en"));
+});
+
+chatLauncher?.addEventListener("click", () => {
+  setChatOpen(Boolean(chatPanel?.hidden));
+});
+
+chatClose?.addEventListener("click", () => {
+  setChatOpen(false);
+  chatLauncher?.focus();
+});
+
+chatPromptButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const topic = button.dataset.chatTopic;
+    const reply = topic ? chatReplies[currentLanguage]?.[topic] : "";
+
+    if (reply) {
+      addChatMessage(reply);
+    }
+  });
+});
+
+window.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && chatPanel && !chatPanel.hidden) {
+    setChatOpen(false);
+    chatLauncher?.focus();
+  }
 });
 
 window.addEventListener("scroll", () => {
